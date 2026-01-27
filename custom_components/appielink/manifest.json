@@ -1,0 +1,12 @@
+{
+  "domain": "appielink",
+  "name": "AppieLink",
+  "codeowners": [
+    "@LeonPhilips"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/LeonPhilips/AppieLink",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/LeonPhilips/AppieLink/issues",
+  "version": "0.1.0"
+}
